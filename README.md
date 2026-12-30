@@ -52,7 +52,7 @@ Install it on the server only. Players join with a normal Minecraft client. In s
 - A new past self smokes and is harmless for its first 2 seconds.
 - Past selves are never saved with your world, and they never break or place blocks.
 
-## Versions of 1.0.0
+## Versions of 1.0.1
 | Loader | Minecraft |
 |---|---|
 | Fabric | 26.4, 26.3, 26.1 to 26.1.2, 1.21.11, 1.21.9 and 1.21.10, 1.21.1, 1.20.1 |
